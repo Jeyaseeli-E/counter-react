@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  padding: 0;
+
+}
+
+.counter-container {
+  width: 600px;
+  margin: 50px auto;
+  padding: 40px;
+  text-align: center;
+  border-radius: 25px;
+
+  background-image: url("/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 80vh;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.counter-container h1 {
+  color: #ffc107;
+  font-size: 50px;
+  font-style: italic;
+  font-weight: bold;
+  margin-top: 50px;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.counter-container h2 {
+  font-size: 80px;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.btn-group {
+  padding-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-group button {
+  padding: 15px 35px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.increment {
+  background: rgb(130, 226, 4);
+  color: black;
+}
+
+.decrement {
+  background: rgb(255, 51, 0);
+  color: black;
+}
+
+.reset {
+
+  background: transparent;
+  color: black;
+  border: 2px solid black !important;
+}
+
+
+.btn-group button:hover {
+  transform: scale(1.08);
+  background-color: aliceblue;
+}
+
+.message {
+  margin-top: 30px;
+  color: #ec1d1d;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+  .counter-container {
+    width: 90%;
+    padding: 30px 20px;
+  }
+
+  .counter-container h1 {
+    font-size: 32px;
+  }
+
+  .count {
+    font-size: 80px;
+  }
+
+  .btn-group {
+    padding: 10px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .btn-group button {
+    width: 50%;
+    font-size: 18px;
+    padding: 14px;
+  }
+
+  .message {
+    font-size: 18px;
+  }
+
+}
